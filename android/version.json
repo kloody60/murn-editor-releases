@@ -1,11 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkUrl": "https://raw.githubusercontent.com/kloody60/murn-editor-releases/main/android/releases/1.0.7/MurnVideo-1.0.7.apk",
-  "sha256": "557979876403bae0c123e9664f7d99b03c95d5e0747c1709afbcd08dec3e6d66",
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apkUrl": "https://raw.githubusercontent.com/kloody60/murn-editor-releases/main/android/releases/1.0.8/MurnVideo-1.0.8.apk",
+  "sha256": "9882ccb3a02026a1fdb1b8c7b170ec4ca6c4158867e5985b3dce55d1c85fa3bc",
   "sizeBytes": 46398507,
   "minSdk": 29,
   "mandatory": false,
-  "notes": "تحديث تجريبي ثاني: إذا وصلك من داخل التطبيق فالتحديث الذاتي يعمل.",
-  "notes_en": "Update test 2: if you received this in the app, in-app updates work."
+  "notes": "الإصدار 1.0.8. موقّع بمفتاح جديد: احذف التطبيق القديم مرة واحدة ثم ثبّت هذه النسخة.",
+  "notes_en": "Version 1.0.8. Signed with a new key: uninstall the old app once, then install this build."
 }
