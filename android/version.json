@@ -1,11 +1,11 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "apkUrl": "https://raw.githubusercontent.com/kloody60/murn-editor-releases/main/android/releases/1.0.9/MurnVideo-1.0.9.apk",
-  "sha256": "e08527bcb7f66e6c6627badac5648dd46f25333f91f0306fdfeb6d7acb031b59",
-  "sizeBytes": 46398507,
+  "versionCode": 11,
+  "versionName": "1.0.10",
+  "apkUrl": "https://raw.githubusercontent.com/kloody60/murn-editor-releases/main/android/releases/1.0.10/MurnVideo-1.0.10.apk",
+  "sha256": "74a44ec241c414a20bb124d3513c0bd0c1a636d6d4a92a96276edcbf1d25fe99",
+  "sizeBytes": 46398503,
   "minSdk": 29,
   "mandatory": false,
-  "notes": "الإصدار 1.0.9: تحديث تجريبي. إذا وصلك من داخل التطبيق فالتحديث الذاتي يعمل.",
-  "notes_en": "Version 1.0.9: update test. If this arrived from inside the app, in-app updates work."
+  "notes": "الإصدار 1.0.10: تحديث تجريبي. إذا وصلك من داخل التطبيق فالتحديث الذاتي يشتغل.",
+  "notes_en": "Version 1.0.10: update test. If this arrived from inside the app, in-app updates work."
 }
